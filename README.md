@@ -1,5 +1,13 @@
 ## Hi there 👋
 
+I'm Kostya
+
+### Contributing to Open Source🌱:
+When I encounter any issues or need features, I contribute to Open Source
+- [pull requests](https://github.com/search?q=author%3Acrutch12&type=pullrequests)
+- [issues](https://github.com/search?q=author%3Acrutch12&type=issues)
+
+
 <!--
 **crutch12/crutch12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
